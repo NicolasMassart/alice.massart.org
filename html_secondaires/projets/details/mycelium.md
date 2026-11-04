@@ -39,3 +39,9 @@ Noah Touré  - Sound Designer  & Concepteur des dialogues
 </div>
 
 ## Galerie
+![alt text](../../../src/img/travail/2026_mycelium/gameplay_1.png)
+![alt text](../../../src/img/travail/2026_mycelium/gameplay_2.png)
+![alt text](../../../src/img/travail/2026_mycelium/gameplay_3.png)
+![alt text](../../../src/img/travail/2026_mycelium/gameplay_4.png)
+![alt text](../../../src/img/travail/2026_mycelium/menu.png)
+![alt text](../../../src/img/travail/2026_mycelium/credits.png)

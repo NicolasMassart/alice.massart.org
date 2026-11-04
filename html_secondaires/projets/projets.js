@@ -96,6 +96,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       'logiciel': 'Logiciel',
       'code-creatif': 'Code Créatif',
       'son': 'Son & Musique',
+      'archeologie-des-medias': 'Archéologie des médias',
     };
     const tagsHTML = categoryClasses
       .map(cls => `<span class="projet-tag">${categoryLabels[cls] || cls}</span>`)

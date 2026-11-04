@@ -57,20 +57,24 @@
         .detail-content a:hover {
             text-decoration: underline;
         }
-        /* Galerie grid */
+        /* Galerie masonry : chaque média va dans la colonne la plus courte (voir layoutGalerie) */
         .detail-galerie {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            grid-auto-flow: dense;
+            display: flex;
+            align-items: flex-start;
             gap: 8px;
             margin: 20px 0;
+        }
+        .galerie-colonne {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
         }
         .detail-galerie img,
         .detail-galerie video {
             width: 100%;
-            height: 100%;
-            aspect-ratio: 1 / 1;
-            object-fit: cover;
+            height: auto;
             display: block;
             border-radius: 8px;
             cursor: pointer;
@@ -78,14 +82,6 @@
         }
         .detail-galerie img:hover,
         .detail-galerie video:hover { opacity: 0.85; }
-        .detail-galerie .galerie-grand {
-            grid-column: span 2;
-            aspect-ratio: 2 / 1;
-        }
-        @media (max-width: 600px) {
-            .detail-galerie { grid-template-columns: repeat(2, 1fr); }
-            .detail-galerie .galerie-grand { grid-column: span 2; aspect-ratio: 2 / 1; }
-        }
 
         /* Lightbox */
         #lightbox {
@@ -259,6 +255,7 @@
                                 next = sibling;
                             }
                             h2.replaceWith(galerie);
+                            initGalerie(galerie);
                         }
                     });
 
@@ -278,6 +275,63 @@
                 <h2>Projet non spécifié</h2>
                 <p>Veuillez retourner aux projets.</p>
             `;
+        }
+
+        // --- Galerie masonry (style Pinterest) ---
+        function nbColonnes() {
+            return window.innerWidth <= 600 ? 2 : 3;
+        }
+
+        // Ratio hauteur / largeur du média (1 tant qu'il n'est pas chargé)
+        function ratioMedia(el) {
+            const w = el.tagName === 'VIDEO' ? el.videoWidth : el.naturalWidth;
+            const h = el.tagName === 'VIDEO' ? el.videoHeight : el.naturalHeight;
+            return w && h ? h / w : 1;
+        }
+
+        function mediaPret(el) {
+            return new Promise(resolve => {
+                if (el.tagName === 'VIDEO') {
+                    if (el.readyState >= 1) return resolve();
+                    el.addEventListener('loadedmetadata', resolve, { once: true });
+                } else {
+                    if (el.complete && el.naturalWidth) return resolve();
+                    el.addEventListener('load', resolve, { once: true });
+                }
+                el.addEventListener('error', resolve, { once: true });
+                setTimeout(resolve, 5000);
+            });
+        }
+
+        // Place chaque média, dans l'ordre, dans la colonne la plus courte
+        function layoutGalerie(galerie) {
+            const n = nbColonnes();
+            const colonnes = [];
+            const hauteurs = new Array(n).fill(0);
+            for (let i = 0; i < n; i++) {
+                const col = document.createElement('div');
+                col.className = 'galerie-colonne';
+                colonnes.push(col);
+            }
+            galerie.medias.forEach(el => {
+                const plusCourte = hauteurs.indexOf(Math.min(...hauteurs));
+                colonnes[plusCourte].appendChild(el);
+                hauteurs[plusCourte] += ratioMedia(el);
+            });
+            galerie.replaceChildren(...colonnes);
+            galerie.nbColonnes = n;
+            // Sortir une vidéo du DOM la met en pause : on relance celles en autoplay
+            galerie.querySelectorAll('video[autoplay]').forEach(v => v.play().catch(() => {}));
+        }
+
+        function initGalerie(galerie) {
+            galerie.medias = Array.from(galerie.children);
+            layoutGalerie(galerie);
+            // Recalcule une fois les dimensions réelles connues
+            Promise.all(galerie.medias.map(mediaPret)).then(() => layoutGalerie(galerie));
+            window.addEventListener('resize', () => {
+                if (galerie.nbColonnes !== nbColonnes()) layoutGalerie(galerie);
+            });
         }
 
         function openLightbox(el) {
