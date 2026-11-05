@@ -124,6 +124,21 @@
         .back-link:hover {
             text-decoration: underline;
         }
+
+        /* Loader */
+        .loader {
+            border: 3px solid transparent; /* Light grey */
+            border-top: 3px solid white; /* Blue */
+            border-radius: 50%;
+            width: 25px;
+            height: 25px;
+            animation: spin 2s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
     </style>
 </head>
 <body>
@@ -153,7 +168,9 @@
     <div class="detail-container">
         <a href="../projets.html" class="back-link">← Retour aux projets</a>
         <div class="detail-content" id="content">
-            <p>Chargement du projet...</p>
+            <!-- <p>Chargement du projet...</p> -->
+            <div class="loader"></div>
+
         </div>
     </div>
 

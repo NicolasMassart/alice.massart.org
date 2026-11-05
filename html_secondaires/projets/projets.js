@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       .replace(/^"(.*)"$/, "$1")   // retire les guillemets autour du champ
       .replace(/""/g, '"');        // transforme "" en "
 
-  lignes.forEach(ligne => {
+  lignes.forEach((ligne, index) => {
     const champs = ligne.split(/;(?=(?:(?:[^"]*"){2})*[^"]*$)/);
 
     const [
@@ -77,7 +77,7 @@ document.addEventListener("DOMContentLoaded", async () => {
       `;
     } else {
       mediaInner = `
-        <img src="../../src/img/${media.trim()}" alt="${altNom}" />
+        <img src="../../src/img/${media.trim()}" alt="${altNom}" loading="${index < 6 ? "eager" : "lazy"}" />
       `;
     }
     const mediaHTML = `<div class="projet-media">${mediaInner}</div>`;
