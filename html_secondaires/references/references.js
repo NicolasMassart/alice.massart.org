@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     // Découper en lignes et ignorer l’en-tête
     const lignes = text.trim().split("\n").slice(1);
 
-    lignes.forEach(ligne => {
+    lignes.forEach((ligne, index) => {
         const [categorie, nom, artiste, date, media, typeMedia] = ligne.split(";");
 
         // Création du conteneur principal
@@ -33,7 +33,7 @@ document.addEventListener("DOMContentLoaded", async () => {
                 </video>
             `;
         } else {
-            mediaHTML = `<img src="${mediaPath}" alt="${nom}">`;
+            mediaHTML = `<img src="${mediaPath}" alt="${nom}" loading="${index < 10 ? "eager" : "lazy"}">`;
         }
 
         // Bloc de légende

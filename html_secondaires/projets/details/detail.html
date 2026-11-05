@@ -125,23 +125,13 @@
             text-decoration: underline;
         }
 
-        /* Loader */
-        .loader {
-            border: 3px solid transparent; /* Light grey */
-            border-top: 3px solid white; /* Blue */
-            border-radius: 50%;
-            width: 25px;
-            height: 25px;
-            animation: spin 2s linear infinite;
-        }
-
-        @keyframes spin {
-            0% { transform: rotate(0deg); }
-            100% { transform: rotate(360deg); }
-        }
     </style>
 </head>
 <body>
+    <div id="site-loader" class="site-loader" role="status" aria-label="Chargement">
+        <span class="loader" aria-hidden="true"></span>
+    </div>
+
     <!-- BARRE DE NAVIGATION -->
     <nav>
         <div class="navbar">
@@ -169,11 +159,12 @@
         <a href="../projets.html" class="back-link">← Retour aux projets</a>
         <div class="detail-content" id="content">
             <!-- <p>Chargement du projet...</p> -->
-            <div class="loader"></div>
+            <span class="loader"></span>
 
         </div>
     </div>
 
+    <script src="../../../script.js"></script>
     <script>
         // Récupérer les paramètres depuis l'URL
         const urlParams = new URLSearchParams(window.location.search);
@@ -389,9 +380,6 @@
             if (e.key === 'Escape') closeLightbox();
         });
 
-        function toggleMenu() {
-            document.querySelector('.menu').classList.toggle('active');
-        }
     </script>
 </body>
 </html>

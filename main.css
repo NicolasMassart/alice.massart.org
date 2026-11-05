@@ -56,6 +56,75 @@ p {
 a{
     color: white;
 }
+
+/*************************************** PAGE LOADER ***************************************/
+.site-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #22767A;
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.site-loader.is-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.loader {
+    --color-1: #fff;
+    --color-2: #219ba1;
+    --size: 1px;
+
+    width: calc(48 * var(--size));
+    height: calc(48 * var(--size));
+    border-radius: 50%;
+    display: inline-block;
+    position: relative;
+    border: calc(3 * var(--size)) solid;
+    border-color: var(--color-1) var(--color-1) transparent transparent;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+}
+
+.loader::after,
+.loader::before {
+    content: '';
+    box-sizing: border-box;
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    border: calc(3 * var(--size)) solid;
+    border-color: transparent transparent var(--color-2) var(--color-2);
+    width: calc(40 * var(--size));
+    height: calc(40 * var(--size));
+    border-radius: 50%;
+    animation: rotationBack 0.5s linear infinite;
+    transform-origin: center center;
+}
+
+.loader::before {
+    width: calc(32 * var(--size));
+    height: calc(32 * var(--size));
+    border-color: var(--color-1) var(--color-1) transparent transparent;
+    animation: rotation 1.5s linear infinite;
+}
+
+@keyframes rotation {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes rotationBack {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(-360deg); }
+}
 /*************************************** BARRE DE NAVIGATION ***************************************/
 
 .navbar {
