@@ -30,6 +30,10 @@
     --ABOUT-border-radius : 50px;
 }
 /*************************************** GENERAL ***************************************/
+*{
+    -webkit-tap-highlight-color: transparent;
+}
+
 body {
     background-color: #22767A;
     margin-top: 60px;

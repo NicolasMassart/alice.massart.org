@@ -35,8 +35,9 @@ Noah Touré  - Sound Designer  & Concepteur des dialogues
 
 ## Téléchargement
 <div style="text-align:center;">
-    <iframe frameborder="0" src="https://itch.io/embed/5095665?bg_color=000000&amp;fg_color=ffffff&amp;link_color=5b8dfa&amp;border_color=ffffff" width="552" height="167"><a href="https://alice-massart.itch.io/mycelium">Mycélium by Alice-Massart, Sukilys</a></iframe>
+    <iframe frameborder="0" src="https://itch.io/embed/5095665?bg_color=000000&amp;fg_color=ffffff&amp;link_color=5b8dfa&amp;border_color=ffffff" width="100%" height="auto"><a href="https://alice-massart.itch.io/mycelium">Mycélium by Alice-Massart, Sukilys</a></iframe>
 </div>
+
 <div style="text-align:center;">
     <a href="https://alice-massart.itch.io/mycelium">Mycélium by Alice-Massart, Sukilys</a>
 </div>
