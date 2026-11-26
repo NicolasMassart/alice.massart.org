@@ -1,0 +1,144 @@
+Liste des tutos à faire :
+- unity
+    - XR
+    - VR
+- Godot
+    - 2D
+- Amos BASIC
+    - Reprendre les tutos de la chaîne Le Bazar de Monos
+
+---
+
+
+Rapport global — alice.massart.org
+
+J'ai lu tout le code (HTML, JS, CSS, CSV et les .md) et vérifié par script que chaque fichier référencé existe bien. Je n'ai rien modifié.
+
+Le problème principal : le passage de l'ancienne palette sombre (#22767A, texte blanc) à la nouvelle palette claire (#d9f1f2, texte noir) n'est pas terminé. Beaucoup d'éléments sont encore réglés pour un fond sombre, et plusieurs textes deviennent illisibles.
+
+---
+
+🔴 Bugs visibles (à corriger en priorité)
+
+Lisibilité (conséquences de la nouvelle palette)
+
+┌──────────────────────────────┬─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+│              Où              │                                              oblème                                                                       │
+├──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Pages détail                 │ Le fond est sombre (--c-sombre) mais le textetitres et paragraphes sont noir sur vert très foncé.                         │
+│ (.detail-content)            │                                                                                                                                                     │
+├──────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Barre de navigation          │ Au survol et sur l'onglet actif, le fond passe en --c-sombre alors que le texte reste noir, donc le texte disparaît.                                │
+├──────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Menu burger (mobile)         │ Les barres sont blanches sur une navbar claire, donc le burger est invisible. Le menu déroulant est sombre et ses liens noirs.                      │
+├──────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Lien « ← Retour »            │ a { color: white } sur fond clair. Il est invisible sur les pages de la boîte à outils, qui n'ont pas d'image de fond floutée.                      │
+├──────────────────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ À propos                     │ Les h3 de la timeline sont blancs sur fond clair, donc invisibles. Les sous-titres, dates et titres de section en #9ecece / #b4dfe1 sur #d9f1f2 ont │
+│                              │  un contraste quasi nul.                                                                                                  │
+├──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Accueil                      │ logoBlancAM.png est un logo blanc posé sur un                                                                             │
+├──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Boutons de filtre            │ Au survol et en état actif, le texte blanc suair) est peu lisible.                                                        │
+├──────────────────────────────┼─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┤
+│ Loader                       │ Les arcs blancs et bleu clair sont peu visibl                                                                             │
+└──────────────────────────────┴─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Bugs fonctionnels
+
+1. Liens imbriqués dans les cartes projets. cartes.js fait de chaque carte un <a>, mais certains noms ou descriptions du CSV contiennent eux-mêmes des <a> (MetaMistic, Suivre ou
+   S'écarter, Volcano, Exploration de l'IA). Un <a> dans un <a> est du HTML inse la carte en plusieurs morceaux.
+2. Images cassées dans suivre-ou-secarter.md : le chemin pointe vers travail/p5js/… alors que le dossier réel est travail/2025_p5js/….
+3. brouillard-3d.md est le template non rempli (« Titre du projet », images inst visible en ligne dans la boîte à outils.
+4. Vidéos qui ne se lancent pas.
+   - les-metamorphoses-du-parquet.md et imposipdf…md utilisent des fichiers .mlisent mal.
+   - Elles n'ont pas non plus l'attribut muted, donc l'autoplay est bloqué.
+   - Aucune vidéo du site n'a playsinline, ce qui pose problème sur iOS.
+5. Ligne 2 de references.csv : <a href"="https://supima.com/"> est du HTML mal formé.
+6. Références sans catégorie ou avec une faute : « ENT- » et « The Artist is pgorie, et graohisme (ligne 29) devrait être graphisme. Ces trois référencesn'apparaissent que dans « Tous ».
+7. Le nom des références sert d'alt : si un nom contient du HTML ou des guille
+8. Les légendes des références n'apparaissent qu'au survol : elles sont inaccessibles sur mobile.
+9. Police Baskerville en .ttc : Chrome et Firefox ne chargent pas les collectiarche parce que Baskerville est installée sur le système, mais chez les autresvisiteurs le texte s'affiche en Times.
+10. Accueil, .title-container : la grille est en 1fr 3fr mais n'a qu'un seul edans la colonne de 25 %. C'est à vérifier visuellement. L'attribut width="750px" est aussi invalide (il faut écrire 750).
+
+---
+
+🟠 Optimisation / performance
+
+Médias (le plus gros gain possible) :
+- src/ pèse 457 Mo et le dépôt .git 511 Mo. 71 fichiers suivis par git font pl
+- Les cartes affichent les images en pleine résolution comme vignettes. Par exemple, la carte « Photographie » charge DSC_0467.JPG, qui fait 8,4 Mo. La même image est rechargée en fond
+  flouté sur la page détail.
+- Les fichiers les plus lourds :
+  - 2026_rabbitsNightAnimation.mp4 : 71 Mo
+  - GrandFormat_foule_alicem.png : 48 Mo
+  - metamorphoses_website.mov : 39 Mo
+  - artsNumeriques_demonstration.mp4 : 33 Mo
+  - les captures PNG de Mycelium et Fractalab : 4 à 5 Mo chacune
+- Ce que je recommande :
+  - images en WebP, environ 1600 px de large au maximum et moins de 300 Ko ;
+  - vignettes séparées d'environ 600 px ;
+  - vidéos en H.264 entre 2 et 5 Mo, avec poster et preload="metadata".
+
+Code :
+- cache: 'no-store' sur les CSV et les .md oblige le navigateur à tout retélécharger à chaque visite. Il vaut mieux le retirer en production.
+- marked est chargé sans numéro de version (npm/marked/marked.min.js, donc touse à jour majeure peut casser le site : il faut fixer la version. marked ethighlight.js bloquent aussi le rendu dans le <head> ; ajouter defer règle ça.
+- La nav est insérée par fetch après le chargement, ce qui provoque un petit s fonctionne pas non plus en file://.
+- Polices : passer en .woff2. Il n'y a que la graisse Medium de BaiJamjuree alors que le CSS demande font-weight: 600, donc le navigateur fabrique un faux gras.
+
+Dépôt :
+- 25 .DS_Store sont encore suivis malgré le .gitignore (à retirer avec git rm
+- 5 fichiers de sauvegarde .png~ sont aussi suivis.
+- Futura.ttc et CrimsonText-Regular.ttf ne servent plus.
+- Baskerville.ttc et Futura.ttc sont des polices système Apple : les publier sur le web pose un problème de licence.
+- Certains noms de fichiers ont des espaces et des accents (Capture d’écran 20e dossier à faire/), ce qui est fragile sur un serveur.
+
+SEO / accessibilité :
+- Aucun favicon, aucune meta description ni balise og:.
+- Le contenu est entièrement chargé en JS, donc peu indexable.
+- Pas de <h1> sur l'accueil ni sur les listes.
+- Le burger est une div cliquable et les réseaux sociaux sont des <button onCludrait mieux utiliser <button> et de vrais <a>.
+
+---
+
+🟡 Incohérences graphiques et de contenu
+
+Couleurs et style :
+- Restes de l'ancienne palette : rgba(33,155,161,…) sur les étiquettes, et des gris codés en dur (#3f3f3f, #1a1a1a).
+- Les arrondis varient sans logique : 5, 6, 8, 10, 12 et 20 px.
+- Espacement en haut de page : 140 px sur les listes (margin-top du body + 80 px), contre 60 px sur les pages détail.
+- La classe .galerie-grand est utilisée dans plusieurs .md mais n'est définie ne sert plus.
+
+Nommage :
+- Les titres d'onglet sont dans un ordre différent selon les pages : « Alice Massart — À propos » d'un côté, « Projets — Alice Massart » de l'autre.
+- about.html charge main.css?v=3, les autres pages non.
+- Les catégories ne suivent pas la même convention : doe / do / de dans les projets, DOE et modelisation3D (avec majuscules) dans les références.
+- La catégorie archeologie-des-medias n'a pas de bouton de filtre.
+
+Dates :
+- Le format change d'une ligne à l'autre : « Juin-Juillet 2026 », « Mars - Avril 2024 », « Septembre 2024 – Février 2025 », et 13/11/2026 dans la boîte à outils.
+- L'ordre chronologique de projets.csv est incohérent : Fractalab (2025-2026) ont mal placés.
+
+Mélange d'encodages : projets.csv contient à la fois des entités HTML (&eacuteirect.
+
+Coquilles relevées :
+- « Jeux Vidéos » → « Jeux vidéo » (accueil)
+- « ene équipe » → « en équipe » (à propos)
+- « traits ete ses formes » (apocalypse.md)
+- « matériaux éléctronique » → « matériaux électroniques »
+- « guide de fabrication » → « guides de fabrication »
+- « Compostion 41 »
+- « Adrien JAQUEMENT » (le fichier s'appelle jacquemet…)
+- « La PLage Étoilée »
+- title="Title" sur la vidéo des Métamorphoses
+
+---
+
+Ordre de correction conseillé
+
+1. Finir la palette claire : couleurs du texte dans .detail-content, navbar, burger, lien retour, page À propos, logo d'accueil. C'est ce qui casse le plus visiblement le site.
+2. Retirer les <a> des noms et descriptions du CSV projets, et mettre ces lien
+3. Corriger les chemins cassés, le template Brouillard, les .mov et les attributs vidéo (muted, playsinline).
+4. Compresser les médias et générer des vignettes.
+5. Polices en woff2 (et régler la licence de Baskerville), version fixe de marked, nettoyage du dépôt.
+6. Harmoniser les dates, les catégories et corriger les coquilles.

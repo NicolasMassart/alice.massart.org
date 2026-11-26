@@ -18,8 +18,8 @@ Le projet met en scène un souvenir d'enfance d'une camarade de classe, un souve
 
 ## Galerie
 
-<video class="galerie-grand" autoplay loop muted src="../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_gameplay.mp4" title="Démonstration du jeu La PLage Étoilée"></video>
-![Illustration pour le jeu La PLage Étoilée](../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_marre.png)
-![Illustration pour le jeu La PLage Étoilée](../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_plage.png)
-![Illustration pour le jeu La PLage Étoilée](../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_trouvailles.png)
-![Illustration pour le jeu La PLage Étoilée](../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_voiture.png)
+<video playsinline class="galerie-grand" autoplay loop muted src="../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_gameplay.mp4" title="Démonstration du jeu La Plage Étoilée"></video>
+![Illustration pour le jeu La Plage Étoilée](../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_marre.png)
+![Illustration pour le jeu La Plage Étoilée](../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_plage.png)
+![Illustration pour le jeu La Plage Étoilée](../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_trouvailles.png)
+![Illustration pour le jeu La Plage Étoilée](../../../src/img/travail/2024_laPlageEtoilee/2024_LaPlageEtoilee_voiture.png)

@@ -32,7 +32,7 @@ Antonella CALDARELLI
 - Krita
 
 ## Galerie
-<video class="galerie-grand" autoplay loop muted src="../../../src/img/travail/2026_icare/videogame_30-04.mp4" title="Démonstration du jeu ICARE"></video>
+<video playsinline class="galerie-grand" autoplay loop muted src="../../../src/img/travail/2026_icare/videogame_30-04.mp4" title="Démonstration du jeu ICARE"></video>
 ![Écran titre du jeu](../../../src/img/travail/2026_icare/v4/v4_1.png)
 ![Écran credit du jeu](../../../src/img/travail/2026_icare/v4/v4_2.png)
 ![Introduction](../../../src/img/travail/2026_icare/v4/v4_3.png)

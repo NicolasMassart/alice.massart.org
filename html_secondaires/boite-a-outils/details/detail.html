@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outil — Alice Massart</title>
+    <link rel="stylesheet" href="../../../main.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+    <!-- Coloration syntaxique des blocs de code -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script defer src="../../gdscript-hljs.js"></script>
+</head>
+<body>
+    <div id="site-loader" class="site-loader" role="status" aria-label="Chargement">
+        <span class="loader" aria-hidden="true"></span>
+    </div>
+
+    <!-- BARRE DE NAVIGATION (nav.html, insérée par script.js) -->
+    <div id="navigationMenu"></div>
+
+    <!-- Lightbox -->
+    <div id="lightbox">
+        <button id="lightbox-close" aria-label="Fermer">×</button>
+        <div id="lightbox-inner"></div>
+    </div>
+
+    <div class="detail-container">
+        <a href="../boite-a-outils.html" class="back-link">← Retour aux outils</a>
+        <div class="detail-content" id="content">
+            <span class="loader"></span>
+        </div>
+    </div>
+
+    <script defer src="../../../script.js"></script>
+    <script defer src="../../detail-render.js"></script>
+    <script defer src="../../detail.js"></script>
+</body>
+</html>

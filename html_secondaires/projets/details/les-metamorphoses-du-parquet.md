@@ -19,4 +19,4 @@ Graphisme pour l'organisation et la communication de l'exposition : affiches, si
 ![Travail d'affiche pour l'exposition Les Métamorphoses du Parquet](../../../src/img/travail/2025_MetamorphosesParquet/2025metamorphoses_affiche.jpg)
 ![Exemple de cartel réalisé pour les exposants et exposantes de l'exposition Les Métamorphoses du Parquet](../../../src/img/travail/2025_MetamorphosesParquet/2025metamorphoses_cartel.png)
 ![Plaquette d'invitation au vernissage de l'exposition Les Métamorphoses du Parquet](../../../src/img/travail/2025_MetamorphosesParquet/2025metamorphoses_invitation.png)
-<video class="galerie-grand" loop autoplay src="../../../src/img/travail/2025_MetamorphosesParquet/2025metamorphoses_website.mov" title="Title"></video>
+<video muted playsinline class="galerie-grand" loop autoplay src="../../../src/img/travail/2025_MetamorphosesParquet/2025metamorphoses_website.mov"></video>

@@ -4,9 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alice Massart — À propos</title>
-    <link rel="stylesheet" href="../main.css?v=3">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="../main.css">
 </head>
 <body>
     <div id="site-loader" class="site-loader" role="status" aria-label="Chargement">
@@ -14,21 +12,7 @@
     </div>
 
     <!-- BARRE DE NAVIGATION -->
-    <nav>
-        <div class="navbar">
-            <a id="accueil" href="/"><img src="../src/img/logoHome.svg" alt="Accueil"></a>
-            <div class="burger" onclick="toggleMenu()">
-                <div></div>
-                <div></div>
-                <div></div>
-            </div>
-            <div class="menu">
-                <a id="projets" href="projets/projets.html">Mes projets</a>
-                <a id="references" href="references/references.html">Mes références</a>
-                <a id="about" href="about.html">À propos</a>
-            </div>
-        </div>
-    </nav>
+    <div id="navigationMenu"></div>
 
     <main class="about-page">
 
@@ -57,7 +41,7 @@
                     <div class="timeline-content">
                         <h3>École Supérieure d'Art et Design, Orléans (45)</h3>
                         <p class="timeline-lieu">Diplôme National Supérieur d'Expression Plastique</p>
-                        <p>Bac +4 en master alternance Jeux Vidéos et Réalités Virtuelles.</p>
+                        <p>Bac +4 en master alternance Jeux vidéo et Réalités Virtuelles.</p>
                     </div>
                 </div>
 
@@ -133,7 +117,7 @@
                     <div class="timeline-content">
                         <h3>Scientific Game Jam Online 2026</h3>
                         <p class="timeline-lieu">Développeuse</p>
-                        <p>Développement d'un jeu vidéo en 48 heures, ene équipe, en partenariat avec des chercheurs en linguistique.</p>
+                        <p>Développement d'un jeu vidéo en 48 heures, en équipe, en partenariat avec des chercheurs en linguistique.</p>
                     </div>
                 </div>
 
@@ -233,6 +217,6 @@
 
     </main>
 
-    <script src="../script.js"></script>
+    <script src="../script.js"></script> 
 </body>
 </html>

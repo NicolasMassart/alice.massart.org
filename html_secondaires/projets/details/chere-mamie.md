@@ -26,14 +26,7 @@ Aurélie MOIROUD *- sound designer & compositrice*
 
 ## Téléchargement
 <div style="text-align:center;">
-    <iframe
-    frameborder="0"
-    src="https://itch.io/embed/4375491"
-    width="100%"
-    height="100%"
-    style="border-radius:10px;">
-        <a href="https://alice-massart.itch.io/imposipdf">Chère Mamie... by Runthia, Alice-Massart, Ankos, Lucie Nussbaum, Mosa Breton, Aurelie, Amoysan</a>
-    </iframe>
+    <iframe frameborder="0" src="https://itch.io/embed/4375491?bg_color=faf7ef&amp;fg_color=786883&amp;link_color=86B5BF&amp;border_color=80aa56" width="100%" height="100%"><a href="https://runthia.itch.io/chere-mamie">Chère Mamie... by Runthia, Alice-Massart, Ankos, Lucie Nussbaum, Mosa Breton, Aurelie, Amoysan</a></iframe>
 </div>
 
 ## Galerie

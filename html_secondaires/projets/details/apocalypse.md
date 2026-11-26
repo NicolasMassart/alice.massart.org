@@ -9,7 +9,7 @@ Affiche typographique créée à partir d'une typographie entièrement inventée
 ## Démarche
 
 Le projet part de la création d'un alphabet à la main.
-Qu'évoque-t-elle ? Qu'évoquent ses traits ete ses formes ?
+Qu'évoque-t-elle ? Qu'évoquent ses traits et ses formes ?
 La typographie, dans la tension qu'elle apporte, devient alors le sujet même de l'affiche avec le thème apocalyptique, portant le sens du mot "Apocalypse" par sa seule structure visuelle.
 
 ## Outils

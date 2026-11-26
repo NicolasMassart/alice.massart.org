@@ -32,5 +32,5 @@ J’avais besoin d’un outil pour créer un cahier d’impression à partir d�
 
 ## Galerie
 
-<video autoplay src="../../../src/img/travail/2026_imposipdf/2025_imposipdfV0.mov" title="Toute première version de l'interface : programme s'executant dans le terminal."></video>
+<video muted playsinline autoplay src="../../../src/img/travail/2026_imposipdf/2025_imposipdfV0.mov" title="Toute première version de l'interface : programme s'executant dans le terminal."></video>
 ![Dernière version de l'interface : vrai logiciel disponible en .app et .exe](../../../src/img/travail/2026_imposipdf/2026_imposipdfInterface.png)

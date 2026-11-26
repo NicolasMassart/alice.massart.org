@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boîte à outils — Alice Massart</title>
+    <link rel="stylesheet" href="../../main.css">
+</head>
+<body>
+    <div id="site-loader" class="site-loader" role="status" aria-label="Chargement">
+        <span class="loader" aria-hidden="true"></span>
+    </div>
+
+    <!-- BARRE DE NAVIGATION (nav.html, insérée par script.js) -->
+    <div id="navigationMenu"></div>
+
+    <div class="page_liste">
+        <!-- FILTRES : data-filter = une ou plusieurs catégories séparées par des espaces -->
+        <div class="filter-buttons">
+            <button data-filter="all">Tous</button>
+            <button data-filter="blender">Blender</button>
+            <button data-filter="godot">Godot</button>
+            <button data-filter="unity">Unity</button>
+        </div>
+
+        <main>
+            <div class="cartes" data-csv="boite-a-outils.csv" data-tri="date"></div>
+            <p>En cours de développement...</p>
+        </main>
+    </div>
+
+    <script src="../cartes.js"></script>
+    <script src="../../script.js"></script>
+</body>
+</html>

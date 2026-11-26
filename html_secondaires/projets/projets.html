@@ -3,50 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alice Massart</title>
+    <title>Projets — Alice Massart</title>
     <link rel="stylesheet" href="../../main.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+    <script defer src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
 </head>
 <body>
     <div id="site-loader" class="site-loader" role="status" aria-label="Chargement">
         <span class="loader" aria-hidden="true"></span>
     </div>
 
-    <!-- BARRE DE NAVIGATION -->
-    <nav>
-        <div class="navbar">
-            <a id="accueil" href="/"><img src="../../src/img/logoHome.svg" alt="Accueil"></a>
-            <div class="burger" onclick="toggleMenu()">
-                <div></div>
-                <div></div>
-                <div></div>
-            </div>
-            <div class="menu">
-                <a id="projets" href="projets.html">Mes projets</a>
-                <a id="references" href="../references/references.html">Mes r&eacute;f&eacute;rences</a>
-                <a id="about" href="../about.html">&Agrave; propos</a>
-            </div>
-        </div>
-    </nav>
+    <!-- BARRE DE NAVIGATION (nav.html, insérée par script.js) -->
+    <div id="navigationMenu"></div>
 
-    <div class="page_projets">
+    <!-- Lightbox (galeries ouvertes dans le panneau detail-panel) -->
+    <div id="lightbox">
+        <button id="lightbox-close" aria-label="Fermer">×</button>
+        <div id="lightbox-inner"></div>
+    </div>
+
+    <div class="page_liste">
+        <!-- FILTRES : data-filter = une ou plusieurs catégories séparées par des espaces -->
         <div class="filter-buttons">
-                <button onclick="filterItems('all')">Tous</button>
-                <button onclick="filterItems(['graphisme', 'edition', 'photographie'])">Édition, Graphisme, Photographie</button>
-                <button onclick="filterItems(['jeu-video', 'experience-immersive','logiciel','code-creatif'])">Jeu vidéo, Expérience immersive, Programmation</button>
-                <button onclick="filterItems(['doe', 'do', 'de', 'modelisation-3d', 'installation'])">Design d'objet et d'espace, Modélisation 3D</button>
-                <button onclick="filterItems(['son'])">Son et musique</button>
-            </div>
-        
-        <!-- PROJETS -->
+            <button data-filter="all">Tous</button>
+            <button data-filter="graphisme edition photographie">Édition, Graphisme, Photographie</button>
+            <button data-filter="jeu-video experience-immersive logiciel code-creatif">Jeu vidéo, Expérience immersive, Programmation</button>
+            <button data-filter="doe do de modelisation-3d installation">Design d'objet et d'espace, Modélisation 3D</button>
+            <button data-filter="son">Son et musique</button>
+        </div>
+
         <main>
-            <div class="projets"></div>
+            <div class="cartes" data-csv="projets.csv"></div>
+
+            <!-- Panneau latéral desktop : fiche projet affichée sans quitter la grille (voir panel.js) -->
+            <aside id="detailPanel" class="detail-panel">
+                <button class="panel-close" aria-label="Fermer la fiche projet">×</button>
+                <div class="detail-panel-content detail-content"></div>
+            </aside>
         </main>
     </div>
-    <script src="projets.js"></script>
+
+    <script src="../cartes.js"></script>
     <script src="../../script.js"></script>
-    
+    <script defer src="../detail-render.js"></script>
+    <script defer src="panel.js"></script>
 </body>
 </html>

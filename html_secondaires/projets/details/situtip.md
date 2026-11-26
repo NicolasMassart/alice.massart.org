@@ -22,7 +22,7 @@ Les deux joueurs vivent ainsi des aventures communes faites de communication, de
 
 ## Galerie
 
-<video class="galerie-grand" autoplay loop muted src="../../../src/img/travail/2024_situtip/2024_situtip_gameplay.mp4" title="Démonstration du jeu SituTip"></video>
+<video playsinline class="galerie-grand" autoplay loop muted src="../../../src/img/travail/2024_situtip/2024_situtip_gameplay.mp4" title="Démonstration du jeu SituTip"></video>
 ![Vue du jeu : Maison principal](../../../src/img/travail/2024_situtip/2024_situtip_home.png)
 ![Vue du jeu : Maison principal et interactions](<../../../src/img/travail/2024_situtip/Capture d’écran 2024-04-16 à 09.27.24.png>)
 ![Vue du jeu : Quartier du haut à gauche](<../../../src/img/travail/2024_situtip/Capture d’écran 2024-04-16 à 09.26.54.png>)

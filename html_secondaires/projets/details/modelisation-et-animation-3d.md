@@ -30,9 +30,9 @@ Utilisation de grease pencil, modélisation 3D basique, add-ons et jeux de lumi�
 
 ## Galerie
 
-<video autoplay muted loop src="../../../src/img/travail/2024-2025_modelisation/2024_fiole.mp4"></video>
+<video playsinline autoplay muted loop src="../../../src/img/travail/2024-2025_modelisation/2024_fiole.mp4"></video>
 ![Modélisation 3D d'un petit sorcier](../../../src/img/travail/2024-2025_modelisation/2024_sorcier.jpg)
 ![Modélisation 3D et animation d'une fiole de potion bleue](../../../src/img/travail/2024-2025_modelisation/2025_beluga.png)
-<video class="galerie-grand" autoplay muted loop src="../../../src/img/travail/2024-2025_modelisation/2025_belugaAnimation.mp4"></video>
-<video class="galerie-grand" autoplay muted loop src="../../../src/img/travail/2024-2025_modelisation/2025_mouseAnimation.mp4"></video>
-<video class="galerie-grand" autoplay muted loop src="../../../src/img/travail/2024-2025_modelisation/2026_rabbitsNightAnimation.mp4"></video>
+<video playsinline class="galerie-grand" autoplay muted loop src="../../../src/img/travail/2024-2025_modelisation/2025_belugaAnimation.mp4"></video>
+<video playsinline class="galerie-grand" autoplay muted loop src="../../../src/img/travail/2024-2025_modelisation/2025_mouseAnimation.mp4"></video>
+<video playsinline class="galerie-grand" autoplay muted loop src="../../../src/img/travail/2024-2025_modelisation/2026_rabbitsNightAnimation.mp4"></video>

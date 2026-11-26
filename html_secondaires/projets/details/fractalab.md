@@ -36,4 +36,4 @@ J'ai donc commencé à développer une expérience immersive en Mixed Reality su
 ![Vue dans la VR](../../../src/img/travail/2026_fractalab/2026_fractalab_vueVR_3.png)
 ![Vue dans la VR](../../../src/img/travail/2026_fractalab/2026_fractalab_vueVR_4.png)
 ![Vue dans la VR](../../../src/img/travail/2026_fractalab/2026_fractalab_vueVR_5.png)
-<video controls autoplay loop src="../../../src/img/travail/2026_fractalab/2026_fractalab_vueVR.mp4" title="Démonstration de l'expérience immersive"></video>
+<video muted playsinline controls autoplay loop src="../../../src/img/travail/2026_fractalab/2026_fractalab_vueVR.mp4" title="Démonstration de l'expérience immersive"></video>
