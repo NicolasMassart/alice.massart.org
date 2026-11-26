@@ -1,1 +1,6 @@
 "Categorie";"Nom";"Date";"Description";"Media";"TypeMedia";"Contenu Supplémentaire";;;;;;;;;;;
+#"godot";"Pense-bête Godot";"13/11/2026";"Pense-bête de commandes pratiques.";;;;;;;;;;;;;;
+#"blender";"Brouillard 3D";"12/11/2026";"Créer un brouillard dans une scène 3D.";;;;;;;;;;;;;;
+#"godot template-utilisable";"Coder le joueur 2D #2 - vue de côté";"03/10/2026";"Coder un joueur facilement pour un jeu 2D en vue de côté.";;;;;;;;;;;;;;
+#"godot template-utilisable";"Coder le joueur 2D #1 - vue du dessus";"04/05/2026";"Coder un joueur facilement pour un jeu 2D en vue du dessus.";;;;;;;;;;;;;;
+#"godot";"Gérer les contrôles";"15/03/2026";"Associer des contrôles (touches, commandes) aux actions du joueur dans le jeu.";;;;;;;;;;;;;;

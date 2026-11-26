@@ -34,10 +34,17 @@
         <main>
             <div class="cartes" data-csv="projets.csv"></div>
 
-            <!-- Panneau latéral desktop : fiche projet affichée sans quitter la grille (voir panel.js) -->
+            <!-- Fiche projet affichée sans quitter la grille : panneau latéral sur desktop, modale plein
+                 écran sur mobile (voir panel.js et les styles .detail-panel/.detail-panel-card dans main.css).
+                 .detail-panel = juste la taille/position (change selon l'écran) ; .detail-panel-card = la
+                 carte visible, identique partout, avec DEUX blocs séparés à l'intérieur : le bouton de
+                 fermeture (sticky) et le contenu (que detail-render.js réécrit entièrement à chaque fiche,
+                 donc il ne doit jamais contenir autre chose que lui). -->
             <aside id="detailPanel" class="detail-panel">
-                <button class="panel-close" aria-label="Fermer la fiche projet">×</button>
-                <div class="detail-panel-content detail-content"></div>
+                <div class="detail-panel-card">
+                    <button class="panel-close" aria-label="Fermer la fiche projet">×</button>
+                    <div class="detail-panel-content detail-content"></div>
+                </div>
             </aside>
         </main>
     </div>

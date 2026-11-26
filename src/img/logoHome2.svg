@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="190.63773mm"
+   height="190.69672mm"
+   viewBox="0 0 190.63773 190.69672"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.7759422"
+     inkscape:cx="631.21424"
+     inkscape:cy="616.85566"
+     inkscape:window-width="1440"
+     inkscape:window-height="900"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g9">
+    <inkscape:page
+       x="0"
+       y="1.5407558e-22"
+       width="190.63773"
+       height="190.69672"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Calque 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(24.036986,-6.2082596)">
+    <g
+       id="g9"
+       transform="matrix(1.490428,0,0,1.5026291,-65.667183,-46.24624)"
+       style="stroke:#000000;stroke-width:3.34109;stroke-dasharray:none;stroke-opacity:1">
+      <g
+         id="g1"
+         inkscape:label="h"
+         style="stroke-width:3.34109;stroke-dasharray:none"
+         transform="translate(-18.334047,-0.94061264)">
+        <path
+           style="fill:none;stroke:#000000;stroke-width:3.34109;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 97.828674,37.553605 V 160.01939"
+           id="path3"
+           sodipodi:nodetypes="cc" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:3.34108;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 48.191215,98.705914 H 97.375344"
+           id="path2" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:3.3411;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+           d="M 47.936303,37.519644 V 159.50924"
+           id="path3-2"
+           sodipodi:nodetypes="cc" />
+      </g>
+      <ellipse
+         style="fill:none;stroke:#000000;stroke-width:3.34109;stroke-linecap:round;stroke-dasharray:none;stroke-opacity:1"
+         id="path4"
+         cx="83.418785"
+         cy="97.765305"
+         inkscape:label="o"
+         rx="30.036627"
+         ry="30.029795" />
+      <path
+         style="fill:none;stroke:#000000;stroke-width:3.3411;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+         d="m 89.55912,78.421632 v 81.725238 l 64.61043,-64.415379 -42.40949,8.796819 z"
+         id="path8"
+         inkscape:label="m" />
+      <g
+         id="g7"
+         transform="matrix(1.2836841,0,0,1.2798089,13.0151,-47.103059)"
+         style="stroke:#000000;stroke-width:2.60668;stroke-dasharray:none;stroke-opacity:1"
+         inkscape:label="e">
+        <circle
+           style="fill:none;stroke:#000000;stroke-width:2.60667;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1"
+           id="path6"
+           cx="98.259117"
+           cy="149.41853"
+           r="10" />
+      </g>
+      <path
+         style="fill:none;stroke:#000000;stroke-width:3.34109;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+         d="M 126.25403,144.12411 H 152.0435"
+         id="path1"
+         sodipodi:nodetypes="cc" />
+    </g>
+  </g>
+</svg>

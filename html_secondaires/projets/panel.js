@@ -1,12 +1,11 @@
-// Panneau latéral desktop pour projets.html : clique sur une carte → fiche affichée dans le panneau
-// (grille → liste verticale défilante) au lieu de naviguer vers detail.html.
-// En dessous de 769px, le lien de la carte navigue normalement (comportement mobile inchangé).
+// Fiche projet pour projets.html : clique sur une carte → fiche affichée dans #detailPanel au lieu de
+// naviguer vers detail.html. Desktop (≥769px) : panneau latéral, grille → liste verticale défilante.
+// Mobile (<769px) : même panneau, mais affiché en modale plein écran (voir le CSS @media max-width:768px).
 // Les .md référencent toujours des images en "../../../src/img/..." (pensées pour details/detail.html,
 // 3 niveaux sous la racine) ; projets.html est 2 niveaux sous la racine, d'où la réécriture ci-dessous.
 
 const IMG_PREFIX_FROM = '../../../src/img/';
 const IMG_PREFIX_TO = '../../src/img/';
-const isDesktop = () => window.matchMedia('(min-width: 769px)').matches;
 
 const main = document.querySelector('.page_liste main');
 const cartesContainer = document.querySelector('.cartes[data-csv]');
@@ -17,7 +16,7 @@ const panelClose = panel?.querySelector('.panel-close');
 if (main && cartesContainer && panel) {
     cartesContainer.addEventListener('click', e => {
         const link = e.target.closest('a.image-container');
-        if (!link || !isDesktop()) return;
+        if (!link) return;
         e.preventDefault();
         openPanel(link.href);
     });
@@ -28,28 +27,29 @@ if (main && cartesContainer && panel) {
         if (e.key === 'Escape' && panel.classList.contains('open')) closePanel();
     });
 
+    // Clic en dehors de la fiche : sur desktop, en dehors du panneau ET de la grille ; en modale
+    // mobile, le panneau occupe tout l'écran (fond sombre), donc un clic directement sur son fond
+    // (pas sur la carte ni le bouton de fermeture) doit aussi fermer, comme la lightbox/.ref-modal.
     document.addEventListener('click', e => {
         if (!panel.classList.contains('open')) return;
+        if (e.target === panel) { closePanel(); return; }
         if (panel.contains(e.target) || cartesContainer.contains(e.target)) return;
         closePanel();
     });
 
     window.addEventListener('popstate', () => {
         const slug = new URLSearchParams(location.search).get('slug');
-        if (slug && isDesktop()) openPanel(location.href, false);
+        if (slug) openPanel(location.href, false);
         else closePanel(false);
     });
 
-    window.addEventListener('resize', () => {
-        if (!isDesktop() && panel.classList.contains('open')) closePanel();
-        updatePanelMaxHeight();
-    });
+    window.addEventListener('resize', updatePanelMaxHeight);
     window.addEventListener('load', updatePanelMaxHeight);
     updatePanelMaxHeight();
 
-    // Fiche ouverte au chargement via lien direct (?slug=...), seulement en version desktop
+    // Fiche ouverte au chargement via lien direct (?slug=...)
     const initialSlug = new URLSearchParams(location.search).get('slug');
-    if (initialSlug && isDesktop()) openPanel(location.href, false);
+    if (initialSlug) openPanel(location.href, false);
 }
 
 // Hauteur exacte de l'espace restant sous la barre de filtre, pour que le panneau/la liste ne
@@ -88,6 +88,7 @@ function openPanel(href, pushHistory = true) {
     main.classList.add('panel-open');
     panel.classList.add('open');
     panelContent.innerHTML = '<span class="loader"></span>';
+    document.body.style.overflow = 'hidden';
     updatePanelMaxHeight();
 
     if (pushHistory) {
@@ -106,5 +107,6 @@ function openPanel(href, pushHistory = true) {
 function closePanel(pushHistory = true) {
     panel.classList.remove('open');
     main.classList.remove('panel-open');
+    document.body.style.overflow = '';
     if (pushHistory) history.pushState({}, '', location.pathname);
 }
