@@ -23,6 +23,7 @@ const categoryLabels = {
   'blender': 'Blender',
   'godot': 'Godot',
   'unity': 'Unity',
+  'amos': 'AMOS',
   'template-utilisable': 'Template utilisable',
 };
 

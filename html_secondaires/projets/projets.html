@@ -17,8 +17,10 @@
 
     <!-- Lightbox (galeries ouvertes dans le panneau detail-panel) -->
     <div id="lightbox">
-        <button id="lightbox-close" aria-label="Fermer">×</button>
-        <div id="lightbox-inner"></div>
+        <div id="lightbox-panel">
+            <button id="lightbox-close" class="modal-close" aria-label="Fermer">×</button>
+            <div id="lightbox-inner"></div>
+        </div>
     </div>
 
     <div class="page_liste">
@@ -42,7 +44,7 @@
                  donc il ne doit jamais contenir autre chose que lui). -->
             <aside id="detailPanel" class="detail-panel">
                 <div class="detail-panel-card">
-                    <button class="panel-close" aria-label="Fermer la fiche projet">×</button>
+                    <button class="panel-close modal-close" aria-label="Fermer la fiche projet">×</button>
                     <div class="detail-panel-content detail-content"></div>
                 </div>
             </aside>

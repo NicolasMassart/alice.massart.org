@@ -44,6 +44,9 @@ function afficherMarkdown(markdown, container, { bgEl, setTitle = true, imgPrefi
 
     container.innerHTML = headerHtml + marked.parse(lines.slice(contentStart).join('\n'));
 
+    // Chargement différé : les images hors écran n'attendent pas de se charger
+    container.querySelectorAll('img').forEach(img => img.loading = 'lazy');
+
     // Coloration syntaxique (si highlight.js est chargé par la page)
     if (window.hljs) container.querySelectorAll('pre code').forEach(el => hljs.highlightElement(el));
 
@@ -163,12 +166,11 @@ function closeLightbox() {
 
 document.addEventListener('DOMContentLoaded', () => {
     const lightbox = document.getElementById('lightbox');
-    const lightboxInner = document.getElementById('lightbox-inner');
     const lightboxClose = document.getElementById('lightbox-close');
     if (!lightbox) return;
 
     lightbox.addEventListener('click', e => {
-        if (e.target === lightbox || e.target === lightboxInner) closeLightbox();
+        if (e.target === lightbox) closeLightbox();
     });
     lightboxClose?.addEventListener('click', closeLightbox);
     document.addEventListener('keydown', e => {

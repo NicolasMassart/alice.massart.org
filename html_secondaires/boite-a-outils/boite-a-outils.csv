@@ -4,3 +4,9 @@
 #"godot template-utilisable";"Coder le joueur 2D #2 - vue de côté";"03/10/2026";"Coder un joueur facilement pour un jeu 2D en vue de côté.";;;;;;;;;;;;;;
 #"godot template-utilisable";"Coder le joueur 2D #1 - vue du dessus";"04/05/2026";"Coder un joueur facilement pour un jeu 2D en vue du dessus.";;;;;;;;;;;;;;
 #"godot";"Gérer les contrôles";"15/03/2026";"Associer des contrôles (touches, commandes) aux actions du joueur dans le jeu.";;;;;;;;;;;;;;
+#"amos";"Créer des visuels pour Amiga 500";"16/12/2025";"Installer et utiliser Deluxe Paint pour dessiner des visuels sur Amiga 500.";;;;;;;;;;;;;;
+#"amos";"Configurer l'émulateur FS-UAE pour Amiga 500+";"17/12/2025";"Installer et configurer l'émulateur FS-UAE pour Amiga 500+.";;;;;;;;;;;;;;
+#"amos";"Installer AMOS The Creator";"17/12/2025";"Installer AMOS The Creator sur l'émulateur FS-UAE.";;;;;;;;;;;;;;
+#"amos";"Installer AMOS Pro 2.0";"19/12/2025";"Installer AMOS Pro 2.0 sur l'émulateur FS-UAE.";;;;;;;;;;;;;;
+#"amos";"Importer du code de VS Code dans AMOS";"17/12/2025";"Écrire son code dans VS Code puis l'importer dans AMOS.";;;;;;;;;;;;;;
+#"amos";"Utiliser l'Object Editor dans AMOS";"19/12/2025";"Importer une image en tant que sprite grâce à l'Object Editor d'AMOS.";;;;;;;;;;;;;;

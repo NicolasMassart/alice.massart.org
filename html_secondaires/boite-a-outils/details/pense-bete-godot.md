@@ -19,6 +19,6 @@ Pense-bête de commandes pratiques.
 
 ## Paramètres
 - Changer les dimensions d'une scène : `Projet → Paramètres → Affichage → Fenêtre`
-- Exécuter une seule scène indépendante : Appuyez sur le bouton `Exécuter la scène actuelle` en haut à droite de l'écran ou appuyez sur `F6` (`Cmd + R` sur macOS). 
+- Exécuter une seule scène indépendante : Appuyez sur le bouton `Exécuter la scène actuelle` en haut à droite de l'écran ou appuyez sur `F6` (`Cmd + R` sur macOS).  
     ![Démonstration de la commande dans l'interface Godot](../../../src/img/outils/executer-scene.png)
 
