@@ -14,209 +14,231 @@
     <!-- BARRE DE NAVIGATION -->
     <div id="navigationMenu"></div>
 
-    <main class="about-page">
+    <!-- Grille en mosaïque : un clic sur une rubrique l'agrandit et réorganise les autres blocs (about.js).
+         Sur mobile, la même structure devient un accordéon. -->
+    <main class="about-page" data-etat="accueil">
 
-        <!-- HERO -->
-        <section class="about-hero">
-            <img class="about-photo" src="../src/img/about/moiphoto.jpg" alt="Alice Massart">
-            <div class="about-intro">
-                <h1 class="about-name">Alice Massart</h1>
-                <p class="about-subtitle">Étudiante à l'École Supérieure d'Art et Design d'Orléans<br>Art et Design Numériques</p>
-                <a href="mailto:alicemassart2+contact@gmail.com" class="about-email">alicemassart2+contact@gmail.com</a>
-                <div class="contact-button">
-                    <button id="insta" onClick="window.open('https://www.instagram.com/alima_crea?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==', '_blank')" role="button" aria-label="Instagram"></button>
-                    <button id="linkedin" onClick="window.open('https://www.linkedin.com/in/alice-massart-042a042b5/', '_blank')" role="button" aria-label="LinkedIn"></button>
-                    <button id="github" onClick="window.open('https://github.com/AliceMassart', '_blank')" role="button" aria-label="GitHub"></button>
+        <div class="bloc bloc-photo duo2" data-bloc="photo">
+            <img src="../src/img/about/moiphoto.jpg" alt="Alice Massart">
+        </div>
+
+        <div class="bloc bloc-nom" data-bloc="nom">
+            <h1 class="about-name"><span>Alice</span> <span>Massart</span></h1>
+            <p class="about-subtitle">Étudiante à l'École Supérieure d'Art et Design d'Orléans</p>
+            <p class="about-subtitle">Designer/Artiste numérique</p>
+        </div>
+
+        <!-- Liens -->
+        <a class="bloc bloc-icone" data-bloc="linkedin" id="linkedin" href="https://www.linkedin.com/in/alice-massart-042a042b5/" target="_blank" rel="noopener" aria-label="LinkedIn"></a>
+        <a class="bloc bloc-icone" data-bloc="github" id="github" href="https://github.com/AliceMassart" target="_blank" rel="noopener" aria-label="GitHub"></a>
+        <a class="bloc bloc-icone" data-bloc="insta" id="insta" href="https://www.instagram.com/alima_crea?utm_source=ig_web_button_share_sheet&amp;igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener" aria-label="Instagram"></a>
+        <a class="bloc bloc-icone" data-bloc="mail" id="mail" href="mailto:alicemassart2+contact@gmail.com" aria-label="Envoyer un mail"></a>
+
+        <!-- Rubriques -->
+        <section class="bloc bloc-section" data-bloc="formations">
+            <h2 class="bloc-titre"><button type="button" aria-expanded="false" aria-controls="contenu-formations">Formations</button></h2>
+            <div class="bloc-contenu" id="contenu-formations">
+                <div class="bloc-contenu-inner">
+                    <div class="about-timeline">
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">2026 – auj.</span>
+                            <div class="timeline-content">
+                                <h3>École Supérieure d'Art et Design, Orléans (45)</h3>
+                                <p class="timeline-lieu">Diplôme National Supérieur d'Expression Plastique</p>
+                                <p>Bac +4 en master alternance Jeux vidéo et Réalités Virtuelles.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">2026</span>
+                            <div class="timeline-content">
+                                <h3>École Supérieure d'Art et Design, Orléans (45)</h3>
+                                <p class="timeline-lieu">Diplôme National d'Art</p>
+                                <p>Parcours : Design Visuel et Graphique (spécialité : Art et Design Numériques)</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">2023</span>
+                            <div class="timeline-content">
+                                <h3>Lycée Guillaume le Conquérant, Falaise (14)</h3>
+                                <p class="timeline-lieu">Baccalauréat général — Mention Bien</p>
+                                <p>Spécialités : Mathématiques, Physique-Chimie<br>
+                                Options : Mathématiques expertes, Section européenne anglais</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">2020</span>
+                            <div class="timeline-content">
+                                <h3>Brevet d'Initiation à l'Aéronautique</h3>
+                                <p class="timeline-lieu">Club AéroClassic — Aérodrome des Monts d'Eraines, Damblainville (14) — Mention Très bien</p>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
             </div>
         </section>
 
-        <!-- FORMATIONS -->
-        <section class="about-section">
-            <h2 class="about-section-title">Formations</h2>
-            <div class="about-timeline">
+        <section class="bloc bloc-section" data-bloc="experiences">
+            <h2 class="bloc-titre"><button type="button" aria-expanded="false" aria-controls="contenu-experiences">Expériences</button></h2>
+            <div class="bloc-contenu" id="contenu-experiences">
+                <div class="bloc-contenu-inner">
+                    <div class="about-timeline">
 
-                <div class="timeline-item">
-                    <span class="timeline-date">2026 – auj.</span>
-                    <div class="timeline-content">
-                        <h3>École Supérieure d'Art et Design, Orléans (45)</h3>
-                        <p class="timeline-lieu">Diplôme National Supérieur d'Expression Plastique</p>
-                        <p>Bac +4 en master alternance Jeux vidéo et Réalités Virtuelles.</p>
+                        <div class="timeline-item">
+                            <span class="timeline-date">Octobre 2026</span>
+                            <div class="timeline-content">
+                                <h3>Orléans Game Jam#4, Orléans (45)</h3>
+                                <p class="timeline-lieu">Game Designer, Développeuse, UI/UX & Compositrice</p>
+                                <p>Direction et organisation d'équipe, conception et développement d'un jeu vidéo en 48 heures, composition de la musique principale du jeu.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Juin - Juillet 2026</span>
+                            <div class="timeline-content">
+                                <h3>Fabrique Pointcarré, Saint-Denis (93)</h3>
+                                <p class="timeline-lieu">Stagiaire designer</p>
+                                <p>Graphisme pour l'organisation et la communication d'une exposition, photographie et retouches, webdesign, prototypage d'objets pour la production artisanale.
+                                    <br>Gestion de projet et gestion de la relation client.</p>
+                            </div>
+                        </div>
+
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Avril 2026</span>
+                            <div class="timeline-content">
+                                <h3>Laboratoire CNRS - ICARE, Orléans (45)</h3>
+                                <p class="timeline-lieu">Stagiaire designer</p>
+                                <p>Création de contenu artistique au service de la visualisation, de la médiation et de la vulgarisation scientifique.
+                                <br>Deux projets :
+                                <br>- Code créatif pour la visualisation de données.
+                                <br>- Jeu vidéo pour s'immerger dans le quotidien des chercheurs.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Mars 2026</span>
+                            <div class="timeline-content">
+                                <h3>Scientific Game Jam Online 2026</h3>
+                                <p class="timeline-lieu">Développeuse</p>
+                                <p>Développement d'un jeu vidéo en 48 heures, en équipe, en partenariat avec des chercheurs en linguistique.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Juin 2025</span>
+                            <div class="timeline-content">
+                                <h3>Fabrique Pointcarré, Saint-Denis (93)</h3>
+                                <p class="timeline-lieu">Stagiaire graphiste</p>
+                                <p>Graphisme pour l'organisation et la communication d'une exposition, photographie et retouches, édition et mise en page, webdesign.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Avril 2024 – auj.</span>
+                            <div class="timeline-content">
+                                <h3>Cours particuliers de piano et solfège, Orléans</h3>
+                                <p class="timeline-lieu">Professeure à domicile</p>
+                                <p>Élèves de 5 à 40 ans, 5 à 8 heures par semaine. Conception d'exercices personnalisés et cours adaptés au niveau de chaque élève.</p>
+                            </div>
+                        </div>
+
+                        <div class="timeline-item">
+                            <span class="timeline-date">Avril 2024 –<br>Avril 2026</span>
+                            <div class="timeline-content">
+                                <h3>Bureau des Étudiants — ESAD Orléans</h3>
+                                <p class="timeline-lieu">Trésorière puis Co-dirigeante</p>
+                                <p>Administratif, organisation d'événements, contact avec les collectifs, mise en place de nouvelles initiatives au sein de l'établissement.</p>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">2026</span>
-                    <div class="timeline-content">
-                        <h3>École Supérieure d'Art et Design, Orléans (45)</h3>
-                        <p class="timeline-lieu">Diplôme National d'Art</p>
-                        <p>Parcours : Design Visuel et Graphique (spécialité : Art et Design Numériques)</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">2023</span>
-                    <div class="timeline-content">
-                        <h3>Lycée Guillaume le Conquérant, Falaise (14)</h3>
-                        <p class="timeline-lieu">Baccalauréat général — Mention Bien</p>
-                        <p>Spécialités : Mathématiques, Physique-Chimie<br>
-                        Options : Mathématiques expertes, Section européenne anglais</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">2020</span>
-                    <div class="timeline-content">
-                        <h3>Brevet d'Initiation à l'Aéronautique</h3>
-                        <p class="timeline-lieu">Club AéroClassic — Aérodrome des Monts d'Eraines, Damblainville (14) — Mention Très bien</p>
-                    </div>
-                </div>
-
             </div>
         </section>
 
-        <!-- EXPÉRIENCES -->
-        <section class="about-section">
-            <h2 class="about-section-title">Expériences</h2>
-            <div class="about-timeline">
+        <section class="bloc bloc-section" data-bloc="competences">
+            <h2 class="bloc-titre"><button type="button" aria-expanded="false" aria-controls="contenu-competences">Compétences</button></h2>
+            <div class="bloc-contenu" id="contenu-competences">
+                <div class="bloc-contenu-inner">
+                    <div class="about-skills-grid">
 
-                <div class="timeline-item">
-                    <span class="timeline-date">Octobre 2026</span>
-                    <div class="timeline-content">
-                        <h3>Orléans Game Jam#4, Orléans (45)</h3>
-                        <p class="timeline-lieu">Game Designer, Développeuse, UI/UX & Compositrice</p>
-                        <p>Direction et organisation d'équipe, conception et développement d'un jeu vidéo en 48 heures, composition de la musique principale du jeu.</p>
+                        <div class="skill-card">
+                            <h3>Langues</h3>
+                            <p>Français – langue maternelle</p>
+                            <p>Anglais – B2/C1</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <h3>Graphisme</h3>
+                            <p style="margin-bottom: 10px;">Affiche, édition, illustration</p>
+                            <p>Scribus, Krita, Inkscape</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <h3>Programmation</h3>
+                            <p style="margin-bottom: 10px;">Web, code créatif et visualisation de données</p>
+                            <p>HTML, CSS, JavaScript, p5.js, Python, React <em>(en cours)</em> et Java <em>(en cours)</em></p>
+                            <p>VS Code, Git et GitHub</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <h3>3D &amp; Interactif</h3>
+                            <p style="margin-bottom: 10px;">Modélisation 3D, jeu vidéo, prototypage d'objets</p>
+                            <p>Blender, Godot, Unity, Arduino</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <h3>Photographie</h3>
+                            <p style="margin-bottom: 10px;">Macrophotographie, paysage, retouche</p>
+                            <p>Nikon D5100</p>
+                        </div>
+
                     </div>
                 </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">Juin - Juillet 2026</span>
-                    <div class="timeline-content">
-                        <h3>Fabrique Pointcarré, Saint-Denis (93)</h3>
-                        <p class="timeline-lieu">Stagiaire designer</p>
-                        <p>Graphisme pour l'organisation et la communication d'une exposition, photographie et retouches, webdesign, prototypage d'objets pour la production artisanale.
-                            <br>Gestion de projet et gestion de la relation client.</p>
-                    </div>
-                </div>
-
-
-                <div class="timeline-item">
-                    <span class="timeline-date">Avril 2026</span>
-                    <div class="timeline-content">
-                        <h3>Laboratoire CNRS - ICARE, Orléans (45)</h3>
-                        <p class="timeline-lieu">Stagiaire designer</p>
-                        <p>Création de contenu artistique au service de la visualisation, de la médiation et de la vulgarisation scientifique.
-                        <br>Deux projets :
-                        <br>- Code créatif pour la visualisation de données.
-                        <br>- Jeu vidéo pour s'immerger dans le quotidien des chercheurs.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">Mars 2026</span>
-                    <div class="timeline-content">
-                        <h3>Scientific Game Jam Online 2026</h3>
-                        <p class="timeline-lieu">Développeuse</p>
-                        <p>Développement d'un jeu vidéo en 48 heures, en équipe, en partenariat avec des chercheurs en linguistique.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">Juin 2025</span>
-                    <div class="timeline-content">
-                        <h3>Fabrique Pointcarré, Saint-Denis (93)</h3>
-                        <p class="timeline-lieu">Stagiaire graphiste</p>
-                        <p>Graphisme pour l'organisation et la communication d'une exposition, photographie et retouches, édition et mise en page, webdesign.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">Avril 2024 – auj.</span>
-                    <div class="timeline-content">
-                        <h3>Cours particuliers de piano et solfège, Orléans</h3>
-                        <p class="timeline-lieu">Professeure à domicile</p>
-                        <p>Élèves de 5 à 40 ans, 5 à 8 heures par semaine. Conception d'exercices personnalisés et cours adaptés au niveau de chaque élève.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <span class="timeline-date">Avril 2024 –<br>Avril 2026</span>
-                    <div class="timeline-content">
-                        <h3>Bureau des Étudiants — ESAD Orléans</h3>
-                        <p class="timeline-lieu">Trésorière puis Co-dirigeante</p>
-                        <p>Administratif, organisation d'événements, contact avec les collectifs, mise en place de nouvelles initiatives au sein de l'établissement.</p>
-                    </div>
-                </div>
-
             </div>
         </section>
 
-        <!-- COMPÉTENCES -->
-        <section class="about-section">
-            <h2 class="about-section-title">Compétences</h2>
-            <div class="about-skills-grid">
+        <section class="bloc bloc-section" data-bloc="interets">
+            <h2 class="bloc-titre"><button type="button" aria-expanded="false" aria-controls="contenu-interets">Centres<br> d'intérêts</button></h2>
+            <div class="bloc-contenu" id="contenu-interets">
+                <div class="bloc-contenu-inner">
+                    <div class="about-skills-grid">
 
-                <div class="skill-card">
-                    <h3>Langues</h3>
-                    <p>Français – langue maternelle</p>
-                    <p>Anglais – B2/C1</p>
+                        <div class="skill-card">
+                            <h3>Musique</h3>
+                            <p>Piano depuis 2016.</p>
+                            <p>Composition pour piano et orchestre à cordes.</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <h3>Code en autodidacte</h3>
+                            <p>Premiers pas sur Scratch en CE1, puis Python et HTML/CSS en 2018, JavaScript en 2024.</p>
+                        </div>
+
+                        <div class="skill-card">
+                            <h3>Aéronautique</h3>
+                            <p>Brevet d'initiation à l'aéronautique en 2020.</p>
+                            <p>Vol à voile depuis 2019.</p>
+                        </div>
+
+                    </div>
                 </div>
-
-                <div class="skill-card">
-                    <h3>Graphisme</h3>
-                    <p style="margin-bottom: 10px;">Affiche, édition, illustration</p>
-                    <p>Scribus, Krita, Inkscape</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Programmation</h3>
-                    <p style="margin-bottom: 10px;">Web, code créatif et visualisation de données</p>
-                    <p>HTML, CSS, JavaScript, p5.js, Python, React <em>(en cours)</em> et Java <em>(en cours)</em></p>
-                    <p>VS Code, Git et GitHub</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>3D &amp; Interactif</h3>
-                    <p style="margin-bottom: 10px;">Modélisation 3D, jeu vidéo, prototypage d'objets</p>
-                    <p>Blender, Godot, Unity, Arduino</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Photographie</h3>
-                    <p style="margin-bottom: 10px;">Macrophotographie, paysage, retouche</p>
-                    <p>Nikon D5100</p>
-                </div>
-
             </div>
         </section>
 
-        <!-- CENTRES D'INTÉRÊTS -->
-        <section class="about-section">
-            <h2 class="about-section-title">Centres d'intérêts</h2>
-            <div class="about-skills-grid">
-
-                <div class="skill-card">
-                    <h3>Musique</h3>
-                    <p>Piano depuis 2016.</p>
-                    <p>Composition pour piano et orchestre à cordes.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Code en autodidacte</h3>
-                    <p>Premiers pas sur Scratch en CE1, puis Python et HTML/CSS en 2018, JavaScript en 2024.</p>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Aéronautique</h3>
-                    <p>Brevet d'initiation à l'aéronautique en 2020.</p>
-                    <p>Vol à voile depuis 2019.</p>
-                </div>
-
-            </div>
-        </section>
+        <!-- Blocs décoratifs -->
+        <div class="bloc bloc-deco" data-bloc="deco1" aria-hidden="true"></div>
+        <div class="bloc bloc-deco" data-bloc="deco2" aria-hidden="true"></div>
+        <div class="bloc bloc-deco" data-bloc="deco3" aria-hidden="true"></div>
 
     </main>
 
-    <script src="../script.js"></script> 
+    <script src="about.js"></script>
+    <script src="../script.js"></script>
 </body>
 </html>
